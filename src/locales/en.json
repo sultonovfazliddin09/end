@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "tours": "Tours",
+    "orders": "Orders",
+    "contact": "Contact"
+  },
+  "common": {
+    "loading": "Loading...",
+    "book_now": "Book Now",
+    "learn_more": "Learn More",
+    "contact_us": "Contact Us",
+    "get_started": "Get Started",
+    "price_per_person": "Price per person",
+    "duration": "Duration",
+    "max_people": "Max people",
+    "days": "days",
+    "included": "What's included",
+    "highlights": "Highlights",
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "hero": {
+    "title": "Discover Amazing Uzbekistan",
+    "subtitle": "Experience the magic of the Silk Road with our expertly guided tours",
+    "cta": "Start Your Journey"
+  },
+  "home": {
+    "why_choose_title": "Why Choose Wow Travels?",
+    "why_choose_subtitle": "We offer exceptional travel experiences with local expertise",
+    "feature_1_title": "Expert Local Guides",
+    "feature_1_desc": "Our guides are born and raised locals with deep cultural knowledge",
+    "feature_2_title": "Authentic Experiences",
+    "feature_2_desc": "Immerse yourself in real Uzbek culture and traditions",
+    "feature_3_title": "Comfortable Travel",
+    "feature_3_desc": "Modern transport and carefully selected accommodations",
+    "popular_tours": "Popular Tours"
+  },
+  "about": {
+    "title": "About Wow Travels",
+    "subtitle": "Your Gateway to Uzbekistan's Wonders",
+    "description": "Wow Travels is a leading travel agency specializing in authentic Uzbekistan experiences. Founded in 2015, we've helped thousands of travelers discover the beauty, culture, and history of our amazing country. Our team of local experts ensures every journey is memorable and meaningful.",
+    "mission": "Our Mission",
+    "mission_text": "To provide authentic, sustainable, and enriching travel experiences that connect visitors with Uzbekistan's rich cultural heritage while supporting local communities.",
+    "experience": "Years of Experience",
+    "happy_travelers": "Happy Travelers",
+    "tours_completed": "Tours Completed"
+  },
+  "tours": {
+    "title": "Explore Uzbekistan",
+    "subtitle": "Discover the best of Uzbekistan with our curated tour packages"
+  },
+  "booking": {
+    "title": "Book Your Tour",
+    "step_1": "Tour Details",
+    "step_2": "Personal Info",
+    "step_3": "Payment",
+    "step_4": "Confirmation",
+    "personal_info": "Personal Information",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "tour_date": "Tour Date",
+    "number_of_people": "Number of People",
+    "special_requests": "Special Requests",
+    "payment_method": "Payment Method",
+    "card": "Credit Card",
+    "cash": "Cash Payment",
+    "transfer": "Bank Transfer",
+    "total_amount": "Total Amount",
+    "confirm_booking": "Confirm Booking",
+    "booking_confirmed": "Booking Confirmed!",
+    "booking_reference": "Booking Reference",
+    "thank_you": "Thank you for choosing Wow Travels! We'll contact you soon with more details."
+  },
+  "orders": {
+    "title": "My Orders",
+    "subtitle": "View and manage your tour bookings",
+    "no_orders": "No orders found",
+    "status": "Status",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled",
+    "booked_on": "Booked on",
+    "tour_date": "Tour date",
+    "people": "People",
+    "amount": "Amount"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our travel experts",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "office_hours": "Office Hours",
+    "working_days": "Monday - Friday: 9:00 AM - 6:00 PM",
+    "weekend": "Saturday: 10:00 AM - 4:00 PM",
+    "sunday": "Sunday: Closed",
+    "contact_form": "Send us a message",
+    "name": "Name",
+    "message": "Message",
+    "send_message": "Send Message"
+  },
+  "footer": {
+    "description": "Discover the wonders of Uzbekistan with Wow Travels. Your adventure begins here.",
+    "quick_links": "Quick Links",
+    "follow_us": "Follow Us",
+    "copyright": "© 2024 Wow Travels. All rights reserved."
+  }
+}

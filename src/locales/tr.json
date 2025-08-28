@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Anasayfa",
+    "about": "Hakkımızda",
+    "tours": "Turlar",
+    "orders": "Siparişler",
+    "contact": "İletişim"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "book_now": "Şimdi Rezervasyon",
+    "learn_more": "Daha Fazla",
+    "contact_us": "Bize Ulaşın",
+    "get_started": "Başlayın",
+    "price_per_person": "Kişi başı fiyat",
+    "duration": "Süre",
+    "max_people": "Maksimum kişi",
+    "days": "gün",
+    "included": "Dahil olanlar",
+    "highlights": "Öne çıkanlar",
+    "sign_in": "Giriş Yap",
+    "sign_out": "Çıkış Yap",
+    "language": "Dil",
+    "theme": "Tema",
+    "light": "Açık",
+    "dark": "Koyu"
+  },
+  "hero": {
+    "title": "Muhteşem Özbekistan'ı Keşfedin",
+    "subtitle": "Uzman rehberlerimizle İpek Yolu'nun büyüsünü yaşayın",
+    "cta": "Yolculuğunuzu Başlatın"
+  },
+  "home": {
+    "why_choose_title": "Neden Wow Travels'ı Seçmelisiniz?",
+    "why_choose_subtitle": "Yerel uzmanlıkla olağanüstü seyahat deneyimleri sunuyoruz",
+    "feature_1_title": "Uzman Yerel Rehberler",
+    "feature_1_desc": "Rehberlerimiz derin kültürel bilgiye sahip yerli halktandır",
+    "feature_2_title": "Otantik Deneyimler",
+    "feature_2_desc": "Gerçek Özbek kültürü ve geleneklerine dalın",
+    "feature_3_title": "Konforlu Seyahat",
+    "feature_3_desc": "Modern ulaşım ve özenle seçilmiş konaklama",
+    "popular_tours": "Popüler Turlar"
+  },
+  "about": {
+    "title": "Wow Travels Hakkında",
+    "subtitle": "Özbekistan'ın Harikalarına Açılan Kapınız",
+    "description": "Wow Travels, otantik Özbekistan deneyimlerinde uzmanlaşmış önde gelen seyahat acentesidir. 2015 yılında kurulan firmamız, binlerce gezginin ülkemizin güzelliğini, kültürünü ve tarihini keşfetmelerine yardımcı oldu. Yerel uzmanlardan oluşan ekibimiz her yolculuğun unutulmaz ve anlamlı olmasını sağlar.",
+    "mission": "Misyonumuz",
+    "mission_text": "Ziyaretçileri Özbekistan'ın zengin kültürel mirasıyla buluşturan, yerel toplulukları destekleyen otantik, sürdürülebilir ve zenginleştirici seyahat deneyimleri sunmak.",
+    "experience": "Yıllık Deneyim",
+    "happy_travelers": "Mutlu Gezgin",
+    "tours_completed": "Tamamlanan Tur"
+  },
+  "tours": {
+    "title": "Özbekistan'ı Keşfedin",
+    "subtitle": "Özenle hazırlanmış tur paketlerimizle Özbekistan'ın en iyilerini keşfedin"
+  },
+  "booking": {
+    "title": "Turunuzu Rezerve Edin",
+    "step_1": "Tur Detayları",
+    "step_2": "Kişisel Bilgiler",
+    "step_3": "Ödeme",
+    "step_4": "Onay",
+    "personal_info": "Kişisel Bilgiler",
+    "first_name": "Ad",
+    "last_name": "Soyad",
+    "email": "E-posta",
+    "phone": "Telefon Numarası",
+    "tour_date": "Tur Tarihi",
+    "number_of_people": "Kişi Sayısı",
+    "special_requests": "Özel İstekler",
+    "payment_method": "Ödeme Yöntemi",
+    "card": "Kredi Kartı",
+    "cash": "Nakit Ödeme",
+    "transfer": "Banka Havalesi",
+    "total_amount": "Toplam Tutar",
+    "confirm_booking": "Rezervasyonu Onayla",
+    "booking_confirmed": "Rezervasyon Onaylandı!",
+    "booking_reference": "Rezervasyon Referansı",
+    "thank_you": "Wow Travels'ı tercih ettiğiniz için teşekkürler! En kısa sürede daha fazla detayla sizinle iletişim kuracağız."
+  },
+  "orders": {
+    "title": "Siparişlerim",
+    "subtitle": "Tur rezervasyonlarınızı görüntüleyin ve yönetin",
+    "no_orders": "Sipariş bulunamadı",
+    "status": "Durum",
+    "pending": "Beklemede",
+    "confirmed": "Onaylandı",
+    "cancelled": "İptal Edildi",
+    "booked_on": "Rezervasyon tarihi",
+    "tour_date": "Tur tarihi",
+    "people": "Kişi",
+    "amount": "Tutar"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Seyahat uzmanlarımızla iletişime geçin",
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "office_hours": "Çalışma Saatleri",
+    "working_days": "Pazartesi - Cuma: 09:00 - 18:00",
+    "weekend": "Cumartesi: 10:00 - 16:00",
+    "sunday": "Pazar: Kapalı",
+    "contact_form": "Bize mesaj gönderin",
+    "name": "Ad",
+    "message": "Mesaj",
+    "send_message": "Mesaj Gönder"
+  },
+  "footer": {
+    "description": "Wow Travels ile Özbekistan'ın harikalarını keşfedin. Maceranız burada başlıyor.",
+    "quick_links": "Hızlı Bağlantılar",
+    "follow_us": "Bizi Takip Edin",
+    "copyright": "© 2024 Wow Travels. Tüm hakları saklıdır."
+  }
+}

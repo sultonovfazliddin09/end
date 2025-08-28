@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "tours": "Turlar",
+    "orders": "Buyurtmalar",
+    "contact": "Aloqa"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "book_now": "Hozir bron qiling",
+    "learn_more": "Batafsil",
+    "contact_us": "Biz bilan bog'laning",
+    "get_started": "Boshlash",
+    "price_per_person": "Kishi uchun narx",
+    "duration": "Davomiyligi",
+    "max_people": "Maksimal odamlar",
+    "days": "kun",
+    "included": "Nimalar kiritilgan",
+    "highlights": "Diqqatga sazovor joylar",
+    "sign_in": "Kirish",
+    "sign_out": "Chiqish",
+    "language": "Til",
+    "theme": "Mavzu",
+    "light": "Yorug'",
+    "dark": "Qorong'u"
+  },
+  "hero": {
+    "title": "Ajoyib O'zbekistonni kashf eting",
+    "subtitle": "Mutaxassis gidlarimiz bilan Ipak yo'lining sehrini his qiling",
+    "cta": "Sayohatingizni boshlang"
+  },
+  "home": {
+    "why_choose_title": "Nega Wow Travels'ni tanlaysiz?",
+    "why_choose_subtitle": "Biz mahalliy tajriba bilan ajoyib sayohat tajribalari taklif qilamiz",
+    "feature_1_title": "Mutaxassis mahalliy gidlar",
+    "feature_1_desc": "Bizning gidlarimiz chuqur madaniy bilimga ega mahalliy aholidan",
+    "feature_2_title": "Haqiqiy tajribalar",
+    "feature_2_desc": "Haqiqiy o'zbek madaniyati va an'analariga sho'ng'ing",
+    "feature_3_title": "Qulay sayohat",
+    "feature_3_desc": "Zamonaviy transport va ehtiyotkorlik bilan tanlangan turar joylar",
+    "popular_tours": "Mashhur turlar"
+  },
+  "about": {
+    "title": "Wow Travels haqida",
+    "subtitle": "O'zbekiston mo'jizalariga yo'l",
+    "description": "Wow Travels - haqiqiy O'zbekiston tajribalari bo'yicha mutaxassis yetakchi sayohat agentligi. 2015-yilda tashkil etilgan, biz minglab sayohatchilarning mamlakatimizning go'zalligi, madaniyati va tarixini kashf qilishlariga yordam berdik. Mahalliy ekspertlar jamoamiz har bir sayohatni esda qolarli va mazmunli qiladi.",
+    "mission": "Bizning missiyamiz",
+    "mission_text": "Mehmonlarni O'zbekistonning boy madaniy merosi bilan bog'laydigan, mahalliy jamoalarni qo'llab-quvvatlaydigan haqiqiy, barqaror va boyituvchi sayohat tajribalarini taqdim etish.",
+    "experience": "Yillik tajriba",
+    "happy_travelers": "Baxtli sayohatchilar",
+    "tours_completed": "Yakunlangan turlar"
+  },
+  "tours": {
+    "title": "O'zbekistonni o'rganing",
+    "subtitle": "Tanlangan tur paketlarimiz bilan O'zbekistonning eng yaxshi joylarini kashf eting"
+  },
+  "booking": {
+    "title": "Turingizni bron qiling",
+    "step_1": "Tur tafsilotlari",
+    "step_2": "Shaxsiy ma'lumotlar",
+    "step_3": "To'lov",
+    "step_4": "Tasdiqlash",
+    "personal_info": "Shaxsiy ma'lumotlar",
+    "first_name": "Ism",
+    "last_name": "Familiya",
+    "email": "Elektron pochta",
+    "phone": "Telefon raqami",
+    "tour_date": "Tur sanasi",
+    "number_of_people": "Odamlar soni",
+    "special_requests": "Maxsus so'rovlar",
+    "payment_method": "To'lov usuli",
+    "card": "Kredit karta",
+    "cash": "Naqd to'lov",
+    "transfer": "Bank o'tkazmasi",
+    "total_amount": "Umumiy summa",
+    "confirm_booking": "Bronni tasdiqlash",
+    "booking_confirmed": "Bron tasdiqlandi!",
+    "booking_reference": "Bron raqami",
+    "thank_you": "Wow Travels'ni tanlaganingiz uchun rahmat! Tez orada batafsil ma'lumot bilan bog'lanamiz."
+  },
+  "orders": {
+    "title": "Mening buyurtmalarim",
+    "subtitle": "Tur bronlaringizni ko'ring va boshqaring",
+    "no_orders": "Buyurtmalar topilmadi",
+    "status": "Holati",
+    "pending": "Kutilmoqda",
+    "confirmed": "Tasdiqlangan",
+    "cancelled": "Bekor qilingan",
+    "booked_on": "Bron qilingan sana",
+    "tour_date": "Tur sanasi",
+    "people": "Odamlar",
+    "amount": "Summa"
+  },
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "subtitle": "Sayohat ekspertlarimiz bilan bog'laning",
+    "address": "Manzil",
+    "phone": "Telefon",
+    "email": "Elektron pochta",
+    "office_hours": "Ish vaqti",
+    "working_days": "Dushanba - Juma: 9:00 - 18:00",
+    "weekend": "Shanba: 10:00 - 16:00",
+    "sunday": "Yakshanba: Dam olish kuni",
+    "contact_form": "Bizga xabar yuboring",
+    "name": "Ism",
+    "message": "Xabar",
+    "send_message": "Xabar yuborish"
+  },
+  "footer": {
+    "description": "Wow Travels bilan O'zbekiston mo'jizalarini kashf eting. Sarguzashtingiz shu yerdan boshlanadi.",
+    "quick_links": "Tezkor havolalar",
+    "follow_us": "Bizni kuzatib boring",
+    "copyright": "© 2024 Wow Travels. Barcha huquqlar himoyalangan."
+  }
+}
